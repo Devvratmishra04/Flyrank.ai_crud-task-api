@@ -7,7 +7,15 @@
     "start": "node src/index.js",
     "dev": "node src/index.js"
   },
-  "keywords": ["api", "crud", "express", "tasks"],
+  "keywords": [
+    "api",
+    "crud",
+    "express",
+    "tasks"
+  ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "swagger-ui-express": "^5.0.1"
+  }
 }
