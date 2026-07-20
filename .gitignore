@@ -1,0 +1,7 @@
+node_modules/
+tasks.db
+tasks.db-journal
+tasks.db-wal
+tasks.db-shm
+.DS_Store
+*.log

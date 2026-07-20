@@ -1,0 +1,23 @@
+{
+  "name": "task-api-w3-sqlite",
+  "version": "1.0.0",
+  "description": "Task API backed by SQLite database (tasks.db) — FlyRank Week 3 Assignment A2",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "api",
+    "crud",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^6.0.1",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
